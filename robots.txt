@@ -1,4 +1,41 @@
+# robots.txt for https://frikit.github.io
+#
+# Everything is public. The named groups below repeat the default rule so each crawler's
+# access is explicit; they grant nothing beyond "User-agent: *". To opt out of a crawler,
+# move it to its own group with "Disallow: /".
+#
+# A plain-text summary for language models is at /llms.txt.
+
 User-agent: *
+Allow: /
+
+# Search engines
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: DuckDuckBot
+User-agent: Applebot
+User-agent: YandexBot
+Allow: /
+
+# AI search and assistants: index pages for answers, or fetch a page a user asked about
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: DuckAssistBot
+User-agent: MistralAI-User
+Allow: /
+
+# AI model training crawlers
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Amazonbot
+User-agent: Meta-ExternalAgent
+User-agent: CCBot
 Allow: /
 
 Sitemap: https://frikit.github.io/sitemap.xml

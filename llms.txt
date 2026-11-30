@@ -1,0 +1,10 @@
+# Victor Osipov
+
+> Victor Osipov is a Senior Software Engineer based in the UK. Open-source work is on GitHub; professional experience is on LinkedIn.
+
+This is Victor Osipov's personal card page at https://frikit.github.io/. It links to public profiles and has no other pages.
+
+## Profiles
+
+- [GitHub (frikit)](https://github.com/frikit): open-source projects and contributions
+- [LinkedIn](https://www.linkedin.com/in/victor-osipov-1407/): professional experience
