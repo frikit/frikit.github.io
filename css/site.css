@@ -1,0 +1,156 @@
+:root {
+  --bg: #16202b;
+  --bg-glow: #24313e;
+  --card: rgba(22, 32, 43, 0.78);
+  --border: rgba(255, 255, 255, 0.12);
+  --text: #e8eef4;
+  --muted: #a7b4c2;
+  --accent: #cfff04;
+  --link-bg: rgba(255, 255, 255, 0.06);
+  --link-bg-hover: rgba(255, 255, 255, 0.14);
+  --shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #eef2f6;
+    --bg-glow: #ffffff;
+    --card: rgba(255, 255, 255, 0.82);
+    --border: rgba(22, 32, 43, 0.12);
+    --text: #16202b;
+    --muted: #4a5868;
+    --accent: #3f6b00;
+    --link-bg: rgba(22, 32, 43, 0.05);
+    --link-bg-hover: rgba(22, 32, 43, 0.11);
+    --shadow: 0 24px 60px rgba(22, 32, 43, 0.15);
+    color-scheme: light;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: 1.5rem;
+  background: radial-gradient(ellipse at center, var(--bg-glow) 0%, var(--bg) 70%) fixed;
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+#stars {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.card {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 26rem);
+  padding: 2.5rem 2rem 2rem;
+  border: 1px solid var(--border);
+  border-radius: 1.25rem;
+  background: var(--card);
+  box-shadow: var(--shadow);
+  text-align: center;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+
+.avatar {
+  display: block;
+  width: 10rem;
+  height: 10rem;
+  margin: 0 auto 1.25rem;
+  border: 3px solid var(--accent);
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(1.75rem, 6vw, 2.125rem);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.role {
+  margin: 0.25rem 0 0;
+  color: var(--accent);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.about {
+  margin: 1.25rem 0 1.75rem;
+  color: var(--muted);
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  padding: 0.5rem 1.1rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--link-bg);
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.links a:hover {
+  background: var(--link-bg-hover);
+  transform: translateY(-1px);
+}
+
+.links a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.links svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  fill: currentColor;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .links a {
+    transition: none;
+  }
+
+  .links a:hover {
+    transform: none;
+  }
+}

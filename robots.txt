@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://frikit.github.io/sitemap.xml
