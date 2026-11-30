@@ -31,5 +31,5 @@ Then open <http://localhost:8000/>.
 GitHub Pages publishes the root of the `main` branch on every push. Check the latest build with:
 
 ```sh
-gh api repos/frikit/frikit.github.com/pages/builds/latest --jq '{status, commit}'
+gh api repos/frikit/frikit.github.io/pages/builds/latest --jq '{status, commit}'
 ```
